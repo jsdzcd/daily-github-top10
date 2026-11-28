@@ -1,27 +1,27 @@
 # 新建 Top10（过去24h） — 2026-11-27
 
 ## 速览（30 秒）
-- Top10 合计 Stars：4853
-- 语言分布：C++ 5 / C# 3 / Haskell 1 / Python 1
-- 热门主题：desktop, acrylic, cross-platform, customization, desktop-app, dotnet, blur, c-plus-plus
+- Top10 合计 Stars：8542
+- 语言分布：Go 4 / C# 3 / C 1 / C++ 1 / Rust 1
+- 热门主题：windows-11, desktop-application, windows-10, dotnet, avalonia, c-plus-plus, c-sharp, clipboard
 - 最热 3 个：
-  1) riveran0226/windows-explorer-blur-mica — ⭐ 498 — acrylic, blur, cpp｜Free Windows 10 & 11 Explorer c
-  2) mist-8659/windows-mouse-keyboard-sharing-kvm — ⭐ 494 — c-plus-plus, clipboard, cross-platform｜Free open-s
-  3) flint63-code/gitdesk-windows — ⭐ 491 — bitbucket, cross-platform, desktop｜Free open-sourc
+  1) Codelab781/windows-clipboard-sync-manager — ⭐ 1725 — avalonia, clipboard, clipboard-history｜Free open-s
+  2) Quill400/windows-image-viewer — ⭐ 1620 — c-plus-plus, cross-platform, desktop-application｜F
+  3) Loris-593/notebook-fan-control-windows — ⭐ 1285 — c-sharp, computer, desktop-application｜Free open-s
 
 ## Top10
 | # | Repo | Stars | Lang | Topics | License | Updated | Why |
 |---:|------|------:|------|--------|---------|---------|-----|
-| 1 | [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | 498 | C++ | acrylic, blur, cpp, customization, dark-mode, desktop | MIT | 2026-11-27 | acrylic, blur, cpp｜Free Windows 10 & 11 Explorer customization tool for Acrylic |
-| 2 | [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | 494 | C++ | c-plus-plus, clipboard, cross-platform, desktop, desktop-app, input-sharing | MIT | 2026-11-27 | c-plus-plus, clipboard, cross-platform｜Free open-source KVM software to share one keyboard and mous |
-| 3 | [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | 491 | C# | bitbucket, cross-platform, desktop, developer-tools, dotnet, git | MIT | 2026-11-27 | bitbucket, cross-platform, desktop｜Free open-source Git GUI client for Windows with visual comm |
-| 4 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | 486 | Haskell | automation, configuration, cross-platform, customization, desktop, haskell | MIT | 2026-11-27 | automation, configuration, cross-platform｜Free open-source keyboard remapping software for Windows wit |
-| 5 | [leaf7684/windows-modern-media-player](https://github.com/leaf7684/windows-modern-media-player) | 486 | C# | audio-player, chromecast, csharp, desktop-app, dotnet, libvlc | MIT | 2026-11-27 | audio-player, chromecast, csharp｜Free open-source Windows media player with VLC playback, vid |
-| 6 | [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) | 485 | C++ | amd, artificial-intelligence, computer-vision, deep-learning, denoising, gpu | MIT | 2026-11-27 | amd, artificial-intelligence, computer-vision｜Free AI image upscaler and photo denoiser for Windows powere |
-| 7 | [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | 483 | C++ | audio, c-plus-plus, desktop-application, downloader, graphical-interface, gui | MIT | 2026-11-27 | audio, c-plus-plus, desktop-application｜Free open-source Windows video downloader GUI for YouTube an |
-| 8 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | 479 | C# | acrylic, backdrop, customization, desktop, desktop-app, dotnet | MIT | 2026-11-27 | acrylic, backdrop, customization｜Free Windows 11 desktop app to customize Mica, Acrylic, and |
-| 9 | [Riven-639/windows-dwm-blur-glass-customizer](https://github.com/Riven-639/windows-dwm-blur-glass-customizer) | 478 | C++ | acrylic, aero, aeroglass, blur, c, desktop | MIT | 2026-11-27 | acrylic, aero, aeroglass｜Free Windows 10 & 11 DWM customization tool for Aero, Acryli |
-| 10 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | 473 | Python | desktop-application, document-editor, document-management, gtk, gtk3, linux | MIT | 2026-11-27 | desktop-application, document-editor, document-management｜Free open-source Windows PDF editor to merge, split, rotate, |
+| 1 | [Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) | 1725 | C# | avalonia, clipboard, clipboard-history, clipboard-manager, clipboard-sharing, clipboard-sync | MIT | 2026-11-27 | avalonia, clipboard, clipboard-history｜Free open-source clipboard manager for Windows with cross-de |
+| 2 | [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | 1620 | C++ | c-plus-plus, cross-platform, desktop-application, image-browser, image-editor, image-processing | MIT | 2026-11-27 | c-plus-plus, cross-platform, desktop-application｜Fast, free Windows image viewer with photo browsing, editing |
+| 3 | [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) | 1285 | C# | c-sharp, computer, desktop-application, dotnet, fan-control, fan-speed-control | MIT | 2026-11-27 | c-sharp, computer, desktop-application｜Free open-source Windows laptop fan control software with cu |
+| 4 | [Ash793318/windows-hardware-monitor](https://github.com/Ash793318/windows-hardware-monitor) | 1149 | C# | cpu, desktop, desktop-application, dotnet, free, gpu | MIT | 2026-11-27 | cpu, desktop, desktop-application｜Free open-source Windows hardware monitoring app for CPU, GP |
+| 5 | [dazacode/vilauncher](https://github.com/dazacode/vilauncher) | 674 | Rust | game-tools, gta, launcher, rockstar, rockstar-games, rockstargames | GPL-3.0 | 2026-11-28 | game-tools, gta, launcher｜VILauncher by the VIPortLive team: install, update and play |
+| 6 | [ZiZc3/VI-Patch](https://github.com/ZiZc3/VI-Patch) | 669 | C |  |  | 2026-11-28 | VI patches for PS5 |
+| 7 | [sergeijang/windows-11-activator](https://github.com/sergeijang/windows-11-activator) | 377 | Go | windows-11, windows-11-activator, windows-activator | NOASSERTION | 2026-11-28 | windows-11, windows-11-activator, windows-activator｜Windows 11 Activator — Windows 11 Activator |
+| 8 | [lindawu10389/stable-cascade-stage-a-pro-patcher-installer](https://github.com/lindawu10389/stable-cascade-stage-a-pro-patcher-installer) | 358 | Go | stable-cascade-stage-a-saf, stable-cascade-stage-a-saf-portable, stable-cascade-stage-a-saf-windows, windows-10, windows-11 | NOASSERTION | 2026-11-28 | stable-cascade-stage-a-saf, stable-cascade-stage-a-saf-portable, stable-cascade-stage-a-saf-windows｜Stable Cascade: stage a.safetensors — Stable Cascade: stage |
+| 9 | [ryu61903/rpcs3-pro-patcher-installer](https://github.com/ryu61903/rpcs3-pro-patcher-installer) | 343 | Go | rpcs3, rpcs3-portable, rpcs3-windows, windows-10, windows-11 | NOASSERTION | 2026-11-28 | rpcs3, rpcs3-portable, rpcs3-windows｜RPCS3 — RPCS3 Portable & Windows Setup |
+| 10 | [Ruiz481/totk-optimizer-nx-pro-patcher-installer](https://github.com/Ruiz481/totk-optimizer-nx-pro-patcher-installer) | 342 | Go | totk-optimizer-nx-optimize, totk-optimizer-nx-optimize-portable, totk-optimizer-nx-optimize-windows, windows-10, windows-11 | NOASSERTION | 2026-11-28 | totk-optimizer-nx-optimize, totk-optimizer-nx-optimize-portable, totk-optimizer-nx-optimize-windows｜TotK Optimizer & NX Optimizer — TotK Optimizer & NX Optimize |
 
 ## 备忘
 - ✅ 想回看的：把链接丢到 `review/queue.md`（你手动维护，最省心）
