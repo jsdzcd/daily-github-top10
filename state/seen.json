@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "duwqijlk/muse-protocol",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "YellowLaborerMarket/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "WindGatorRise37/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "WyrmClimberManacle/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "TurtleReside/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "weldbladesmithwharf/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "WindowStaffGate11/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "WerewolfEmuHub/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "Violetnyudress/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "TrooperFilter/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "openai/codex",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "ggml-org/llama.cpp",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "kubernetes/kubernetes",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "vinta/awesome-python",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "affaan-m/ECC",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "duwqijlk/muse-protocol",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "YellowLaborerMarket/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "WindGatorRise37/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "WyrmClimberManacle/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "TurtleReside/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "weldbladesmithwharf/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "WindowStaffGate11/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "WerewolfEmuHub/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "Violetnyudress/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
-      "name": "TrooperFilter/Gemini-Config-Checker-",
-      "date": "2026-11-14"
-    },
-    {
       "name": "edgerunners2/capri-ai-desktop",
       "date": "2026-11-16"
     },
@@ -1623,6 +1503,118 @@
     {
       "name": "agarnier471/base-uniswap-sniper-bot",
       "date": "2026-11-27"
+    },
+    {
+      "name": "nullmoth/daisy",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "forguse/ref-to-pptx-skill",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "saintaddyy/discord-tunnel",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Clasponpierce/pokerwise-ai-trainer",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "CrushCraneModify/poker-tiltguard",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Rivetsestation/sparkbot",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "RParagon/Launcher-do-rafa",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "nucleusbiomancerstir/poker-tableread",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "MopMonkAI/MopMonk-DS-1.0-Preview",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "openai/codex",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "react/react-native",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "earendil-works/pi",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "nodejs/node",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "forguse/ref-to-pptx-skill",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "RinNguyens/vnlogos",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Mali34465/gta-vi-pc-port-leonida",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "ojytebuwolakoru/reddit-scraper",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "finktheartist/aura-clash-ui",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "umbra527/windows-multi-store-game-launcher",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "elkar5334/thunderstore-mod-manager",
+      "date": "2026-11-28"
     }
   ]
 }
