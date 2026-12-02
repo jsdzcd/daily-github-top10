@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "free-dam-man/cloud-exit-node-deploy",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "prusa3d/prusa-connect",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "ChrisTitusTech/lg-debloat",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "capllen/Subnook",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "dmitrykurash/holospot",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "Lemxy/WinRust",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "ikow/java4shell-poc",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "replit/datacat",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "0xkaka/homeport",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "SamG-Coder/SmartImposter",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "Graphify-Labs/graphify",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "codecrafters-io/build-your-own-x",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "nilbuild/developer-roadmap",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "awesome-selfhosted/awesome-selfhosted",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "vinta/awesome-python",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "mattpocock/skills",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "free-dam-man/cloud-exit-node-deploy",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "prusa3d/prusa-connect",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "ChrisTitusTech/lg-debloat",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "dmitrykurash/holospot",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "ikow/java4shell-poc",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "replit/datacat",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "geerlingguy/chronytop",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "sfewer-r7/CVE-2026-123007",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "parallel-web/parallel-search-evals",
-      "date": "2026-11-17"
-    },
-    {
-      "name": "xikhar/papertrails",
-      "date": "2026-11-17"
-    },
-    {
       "name": "Bodila51/gtavi-claudecode",
       "date": "2026-11-18"
     },
@@ -1495,6 +1375,126 @@
     {
       "name": "uplandmiller/claude-code-cli-studio-x64",
       "date": "2026-11-30"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "SandBar-developer/VIctory-SandBar",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "BrakemanCutters10/OBS-Studio-Windows-Portable",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "theNetworkChuck/the-burrow",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "RyouDYFZ/RecognizeMe",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "paoloanzn/ane-native",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "aasejacobsen56168/papaya-nsfw-llm",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "tsssgoofy/lowtide-vi",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "rohamrajabzadeh/raspberry-vpn",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "anthropics/skills",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "microsoft/markitdown",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Graphify-Labs/graphify",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "theNetworkChuck/the-burrow",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "rohamrajabzadeh/raspberry-vpn",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "niconielsen32/open-reality-view",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Iturintel/qix",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "matheusmongarde/zapflow",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "zxfsadly/chinese-writing-skills",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "marselnenaj/tiny-voca-de",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "PramaLLC/BEN3",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "criptogus/juridico-open",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "McFlurry76/gemini-on-duty",
+      "date": "2026-12-01"
     }
   ]
 }
