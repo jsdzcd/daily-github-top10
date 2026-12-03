@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "Bodila51/gtavi-claudecode",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "sourmitocand1987/VividFrame-GPU",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "bothaggsigym1988/frameglide",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "0marContreras/gta6recomp",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "bookwjitchieni1986/blender-ai-mcp-addon",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "iamajmeena/neonclipping",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "MSNightmare/FastUnlock",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "duwqijlk/google-trial-tool",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "bogdan239/uberdesigner-studio",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "DMTWEAKS/TraySense",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "codecrafters-io/build-your-own-x",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "nilbuild/developer-roadmap",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "mattpocock/skills",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "affaan-m/ECC",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "deepseek-ai/deepseek-harness",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "Bodila51/gtavi-claudecode",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "bookwjitchieni1986/blender-ai-mcp-addon",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "iamajmeena/neonclipping",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "duwqijlk/google-trial-tool",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "bogdan239/uberdesigner-studio",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "VampireDruidEngine/Autodesk-Revit-2027-AI",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "PolygonMaintenance/FlstudioAIproducer",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "RescuerDevelop/CapCut-AI-PC-Latest",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "dominguespbjader-cloud/schedule-1-coop-solroven",
-      "date": "2026-11-18"
-    },
-    {
-      "name": "piyushverse001/quantconnect-lean-selvon-research",
-      "date": "2026-11-18"
-    },
-    {
       "name": "nataphong-lab/Open-Source-Face-Recognition-Ultimate",
       "date": "2026-11-19"
     },
@@ -1495,6 +1375,126 @@
     {
       "name": "McFlurry76/gemini-on-duty",
       "date": "2026-12-01"
+    },
+    {
+      "name": "wrong-nebula/forma",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Kenzamn/lily",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "RX-003/g1-multiline-research",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "TeacherPinpoint/LocalSend",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "ObsidianPacker/Stirling-PDF",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "cementostrichsport/Optimizer",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "PrivateInverter/ComfyUI",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "SwimmerLadle/TranslucentTB",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Yottaflatrack/ExplorerPatcher",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "msitarzewski/agency-agents",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "mattpocock/skills",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "PrivateInverter/ComfyUI",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "BarrierPupa58/Upscayl",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "KeyStormFluctuate/PClabs",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "kasonye/browser-pilot",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "ricky5932TW/market-terminal",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "GordenSun/marble-drop-mv",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "qubitsolana/solanaqubit",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "deqwreew-oss/haruko-waits",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Shrey-55/3b1b-explainer",
+      "date": "2026-12-02"
     }
   ]
 }
