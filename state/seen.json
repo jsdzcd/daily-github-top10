@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "ItsNotRexed/Leonida",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "hatsunemiku-ai/google-one-tools",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "R0Y00/Xbox2Windows",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "omonkeyz/xbox-emulator",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "leanprover-community/riemann-hypothesis",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "danielwh2/sprite-stacking",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "sybil-solutions/skill-distill",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "MoritzPindorek/Five-Laws-of-AI-Agents",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "silflemming5-jpg/fl-studio-tabarin-beat-lab",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "ahmedbkareno1-stack/windows-activation-script-lekalin",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "n8n-io/n8n",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "microsoft/vscode",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "electron/electron",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "nilbuild/developer-roadmap",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "affaan-m/ECC",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "ItsNotRexed/Leonida",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "hatsunemiku-ai/google-one-tools",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "R0Y00/Xbox2Windows",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "sybil-solutions/skill-distill",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "sous-labs/songe",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "bjekuipers2004/Crypto-Miner-Silent",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "w01fb0ss/PiBot",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "sabrinfathimaa-beep/dlss-5-swapper-compatibility",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "prakashharapanahalli448-arch/marvel-rivals-calvion",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "dev-bad/arc-raiders-norvena",
-      "date": "2026-11-20"
-    },
-    {
       "name": "EL4CTEO/fast-anything",
       "date": "2026-11-21"
     },
@@ -1495,6 +1375,126 @@
     {
       "name": "qubitsolana/solanaqubit",
       "date": "2026-12-03"
+    },
+    {
+      "name": "gamingwithhomie/larp",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "GTA-Vl-Port-PC/.github",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "viante-ai/free-face-recognition",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "vercel-labs/tui",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "naziraseraezra/Gta6-port",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "avenoxai/hook-kutuphanesi",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Tracktercharge/RustyFiles-X",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "brickpigeonport/LocalSend-Connect",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "CityChampionBoutique/orca-community",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "blizzardmitemode56/VIctory-Plus",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "microsoft/vscode",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "mattpocock/skills",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "viante-ai/free-face-recognition",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "vercel-labs/tui",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "nazribenla/jastxmarket",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Oiltheexemplify/ai-crypto-signals",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Onyxoacolander/ai-image-upscaler",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "BilibiliSponsorBlock/plugin",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "shadcn/laravel-starter-kits",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "alchaincyf/huashu-douyin-kit",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "hillevijacobijackel77/Seed-Generator",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "rinbayconra1977/mit-institute-free-ai-api",
+      "date": "2026-12-04"
     }
   ]
 }
