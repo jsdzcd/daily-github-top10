@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "Marvisak/VIctory",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "lenguyenkhang816792-arch/gta-6-pc-emulator",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "Meetsaini/emulator",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "Mouad06/gta",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "ubiquitarianism/leonida",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "betty67060/metamask-rabby-phantom-vault-decryptor",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "mutex-gander/hyperliquid-perp-market-maker-bot",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "gableotter/fortnite-hwid-spoofer-cheat",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "lucasito92/delta-executor-pc",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "Albertop596/escape-from-tarkov-cheat-radar",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "practical-tutorials/project-based-learning",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "torvalds/linux",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "react/react",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "CyC2018/CS-Notes",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "flutter/flutter",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "twbs/bootstrap",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "huggingface/transformers",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "langflow-ai/langflow",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "vercel/next.js",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "Meetsaini/emulator",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "ubiquitarianism/leonida",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "betty67060/metamask-rabby-phantom-vault-decryptor",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "mutex-gander/hyperliquid-perp-market-maker-bot",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "soderberg65595/jupiter-v6-atomic-arbitrage-bot",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "Andreasv6556/pump-fun-sniper-bundler-bot",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "whittaker627/solana-mev-jito-arbitrage-bot",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "Enrico339/solana-sniper-bot-2026",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "ddang048/seed-phrase-balance-checker-multichain",
-      "date": "2026-11-23"
-    },
-    {
-      "name": "daniellegonzalez0195/bip39-mnemonic-seed-balance-checker",
-      "date": "2026-11-23"
-    },
-    {
       "name": "fxceless/victory-fork",
       "date": "2026-11-24"
     },
@@ -1511,6 +1391,126 @@
     {
       "name": "d3xvn/pawn",
       "date": "2026-12-05"
+    },
+    {
+      "name": "liebridunin1973/meshmuse",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "sai2fast/zword",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "peroroti1973/biomewright",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "bigedpauprof1983/commonvault",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "onuncapca1973/patchmind-free-api-for-blender",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "shengshu-ai/Vidu-S3",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "righrasliastif1987/quadsmith",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "LoreanXavier/WinCompositorGuard",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "VoiceStudio-Labs/VoiceStudio",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "veristack-ai/id-document-verification-api-python",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "torvalds/linux",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "react/react",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "TheAlgorithms/Python",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "flutter/flutter",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "twbs/bootstrap",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "huggingface/transformers",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "langflow-ai/langflow",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "vercel/next.js",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "kubernetes/kubernetes",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "liebridunin1973/meshmuse",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "onuncapca1973/patchmind-free-api-for-blender",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "shengshu-ai/Vidu-S3",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "VoiceStudio-Labs/VoiceStudio",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "veristack-ai/id-document-verification-api-python",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "veristack-ai/face-recognition-api-javascript",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "veristack-ai/face-recognition-api-python",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "veristack-ai/synthetic-test-documents-api-javascript",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "veristack-ai/synthetic-test-documents-api-python",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "veristack-ai/id-document-verification-api-javascript",
+      "date": "2026-12-07"
     }
   ]
 }
