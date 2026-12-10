@@ -1,118 +1,6 @@
 {
   "items": [
     {
-      "name": "Belobug/VIctory-Belobug-AMD",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "avatarmanz/VIctory-7900XTX",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "HoangMinh-sikula/rob-run-mod-trainer",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "alesha-pro/llm.asm",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "ReachProject-Git/Reach-Project-Emulator-For-GTA-6",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "erkamyaman/rea-games",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "mgreen5197/PClabs",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "lsernau/grh-lean",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "Moh4696/inkworks-skill",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "nam66229/forza-horizon-6-telemetry-tuning-hud",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "f/prompts.chat",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "krahets/hello-algo",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "EbookFoundation/free-programming-books",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "nilbuild/developer-roadmap",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "awesome-selfhosted/awesome-selfhosted",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "mattpocock/skills",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "alesha-pro/llm.asm",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "erkamyaman/rea-games",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "mgreen5197/PClabs",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "Moh4696/inkworks-skill",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "claudio00344/ola-s1-mods-hyper-scooter-unlock",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "GregoryPerry76835/comfyui-0-46-flux-local-ai-generator-de",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "Sita91/comfyui-0-46-flux-local-ai-generator-de",
-      "date": "2026-11-25"
-    },
-    {
-      "name": "MarcosDupont37/comfyui-0-46-flux-local-ai-generator-de",
-      "date": "2026-11-25"
-    },
-    {
       "name": "DoubleGhosty/cool_fox",
       "date": "2026-11-26"
     },
@@ -1511,6 +1399,126 @@
     {
       "name": "veristack-ai/id-document-verification-api-python",
       "date": "2026-12-08"
+    },
+    {
+      "name": "tiann/iDroid",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "facebookresearch/universal-brain",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "BladesmithNote/DolphinPro",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "fiendpelicanmarch/OllamaDesktop",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "RapidMartinRenew/XMRigEnhanced",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "RollerWarehouse/YuzuEnhanced",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "swarmbaserecord93/FreqtradeEnhanced",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "marselnenaj/tachyon",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "ossu/computer-science",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "f/prompts.chat",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "rustdesk/rustdesk",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "mattpocock/skills",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "fiendpelicanmarch/OllamaDesktop",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "haskaomni/koma-rig",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "FaceOnLive/Face-Liveness-Detection-SDK-Windows",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "AabyssZG/NemesIIS-CVE-2026-142748",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "shegongkuAPI/sgk-api-docs",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "egoist/motionscript",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "DeepNeuron/open-recursion",
+      "date": "2026-12-09"
     }
   ]
 }
