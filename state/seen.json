@@ -1,118 +1,6 @@
 {
   "items": [
     {
-      "name": "nullmoth/daisy",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "forguse/ref-to-pptx-skill",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "saintaddyy/discord-tunnel",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "Clasponpierce/pokerwise-ai-trainer",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "CrushCraneModify/poker-tiltguard",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "Rivetsestation/sparkbot",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "RParagon/Launcher-do-rafa",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "nucleusbiomancerstir/poker-tableread",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "MopMonkAI/MopMonk-DS-1.0-Preview",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "Nwflower/Reims-Go",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "openai/codex",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "ggml-org/llama.cpp",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "react/react-native",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "earendil-works/pi",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "nodejs/node",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "awesome-selfhosted/awesome-selfhosted",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "vinta/awesome-python",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "forguse/ref-to-pptx-skill",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "Nwflower/Reims-Go",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "RinNguyens/vnlogos",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "Mali34465/gta-vi-pc-port-leonida",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "ojytebuwolakoru/reddit-scraper",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "finktheartist/aura-clash-ui",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "umbra527/windows-multi-store-game-launcher",
-      "date": "2026-11-28"
-    },
-    {
-      "name": "elkar5334/thunderstore-mod-manager",
-      "date": "2026-11-28"
-    },
-    {
       "name": "Wangdev0/ebti",
       "date": "2026-11-30"
     },
@@ -1431,6 +1319,126 @@
     {
       "name": "csuyincs-creator/dawnui",
       "date": "2026-12-11"
+    },
+    {
+      "name": "MeshInfiltratorGuide/Lossless-Scaling-2026",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "anomalyco/blood",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "huami1314/Facet",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "lovisdotio/cloud-lab",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Dgkncn/antigravity-breakarmor",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "WraithRegentBeam/GTA6-Vice-City-Windows-Research",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "YottaFlamingo/GTA6-Vice-City-Desktop-Research",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "zhenbai123/GPT-code-video-skills",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "xsser/agx",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "openai/codex",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Leonxlnx/taste-skill",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "react/react-native",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "earendil-works/pi",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "mattpocock/skills",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "lovisdotio/cloud-lab",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Dgkncn/antigravity-breakarmor",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "zhenbai123/GPT-code-video-skills",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "xsser/agx",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "KrakenMonitor/Ai-illustrator-2026",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "w1379/Edinburgh-Through-the-Lens",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Exploit-Garbage/Plumb",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "proofofian/spendgate",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "heldeneye/storm-passage",
+      "date": "2026-12-12"
     }
   ]
 }
