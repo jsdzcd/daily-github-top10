@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "Wangdev0/ebti",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "EchoStretch/kstuff-ng",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "stonemillkeystone33/nsp-box-emulator-x64",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "oatraven/pro-tools-audio-x64",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "AttilaHuff/roblox-executor-x64",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "chunkbuffer/gemma-3-local-ai-win64",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "egretprairie62787/solana-bot-cli",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "tantivyassembly/american-truck-simulator-companion-x64",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "douglas3554/uniswap-v4-mev-bot",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "sparktart87/localsend-pro",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "yt-dlp/yt-dlp",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "avelino/awesome-go",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "farion1231/cc-switch",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "Genymobile/scrcpy",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "harry0703/MoneyPrinterTurbo",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "ripienaar/free-for-dev",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "excalidraw/excalidraw",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "Wangdev0/ebti",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "stonemillkeystone33/nsp-box-emulator-x64",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "oatraven/pro-tools-audio-x64",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "chunkbuffer/gemma-3-local-ai-win64",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "egretprairie62787/solana-bot-cli",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "tantivyassembly/american-truck-simulator-companion-x64",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "douglas3554/uniswap-v4-mev-bot",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "sparktart87/localsend-pro",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "statorwander4815/reaper-daw",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "uplandmiller/claude-code-cli-studio-x64",
-      "date": "2026-11-30"
-    },
-    {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "date": "2026-12-01"
     },
@@ -1559,6 +1439,126 @@
     {
       "name": "earthtojake/swing",
       "date": "2026-12-13"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "vanwayplus/open_solved_jepa",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "RitOnchain/awesome-free-fable",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "ds-kimi/keytremor",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "IdentityCop/car-negotiation-skill",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "joranemla/hotd0g-files",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "ardov/lumos-ar",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "soflomart/proof-of-humanity",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "budongdaimadejilao/BandPilot",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "farion1231/cc-switch",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Genymobile/scrcpy",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "harry0703/MoneyPrinterTurbo",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "ripienaar/free-for-dev",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "vanwayplus/open_solved_jepa",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "RitOnchain/awesome-free-fable",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "ds-kimi/keytremor",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "soflomart/proof-of-humanity",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "current/matter",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "icodehq/opensky",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "fishaudio/fish-realtime",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "EschatiaLabs/localdive",
+      "date": "2026-12-14"
     }
   ]
 }
