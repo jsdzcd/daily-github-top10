@@ -1,27 +1,27 @@
 # 限定领域 Top10 — 2026-12-15
 
 ## 速览（30 秒）
-- Top10 合计 Stars：1837
-- 语言分布：Python 8 / Go 1 / JavaScript 1
-- 热门主题：computer-use, chatgpt, codex, 3d-reconstruction, agent-skills, ai-agent, ai-agents, anthropic
+- Top10 合计 Stars：1636
+- 语言分布：Python 6 / JavaScript 2 / TypeScript 2
+- 热门主题：3d-reconstruction, agent-skills, blender, camera-tracking, claude-code, mcp, midi, piano
 - 最热 3 个：
-  1) icodehq/icode-dive — ⭐ 437 — chatgpt, codex, computer-use｜Open-source alternati
-  2) geohot0199/JEPA — ⭐ 358 — Here is it what you need.
-  3) RitOnchain/awesome-claude-certifications — ⭐ 168 — anthropic, awesome-list｜The complete free guide to
+  1) azakhary/humanoit — ⭐ 540 — Open-source 3D character editor for body and face 
+  2) TiElixir/blender-anything — ⭐ 237 — 3d-reconstruction, agent-skills, blender｜Film a pl
+  3) OpenDCAI/Robodive — ⭐ 131 — 
 
 ## Top10
 | # | Repo | Stars | Lang | Topics | License | Updated | Why |
 |---:|------|------:|------|--------|---------|---------|-----|
-| 1 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | 437 | Go | chatgpt, codex, computer-use, desktop-agent, desktop-automation, electron | Apache-2.0 | 2026-12-16 | chatgpt, codex, computer-use｜Open-source alternative to OpenAI Skydive: local-first, cros |
-| 2 | [geohot0199/JEPA](https://github.com/geohot0199/JEPA) | 358 | Python |  | MIT | 2026-12-15 | Here is it what you need. |
-| 3 | [RitOnchain/awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) | 168 | Python | anthropic, awesome-list | NOASSERTION | 2026-12-15 | anthropic, awesome-list｜The complete free guide to every Claude certification and ba |
-| 4 | [naklecha/caramel-2](https://github.com/naklecha/caramel-2) | 157 | Python |  | Apache-2.0 | 2026-12-16 |  |
-| 5 | [CharlieDreemur/Anyone3D](https://github.com/CharlieDreemur/Anyone3D) | 151 | Python | 3d-reconstruction, agent-skills, blender, digital-human, shape-keys | MIT | 2026-12-16 | 3d-reconstruction, agent-skills, blender｜A portrait to an editable 3D head in Blender. An agent skill |
-| 6 | [0xSero/obliterate-model](https://github.com/0xSero/obliterate-model) | 145 | Python |  | MIT | 2026-12-15 | Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LL |
-| 7 | [teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA) | 123 | Python |  |  | 2026-12-15 | Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 2 |
-| 8 | [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) | 105 | Python | ai-agents, computer-use, llm, macos, mujoco, robotics | MIT | 2026-12-15 | ai-agents, computer-use, llm｜A nano Skydive for macOS and Linux: two off-the-shelf vision |
-| 9 | [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) | 99 | JavaScript | ai-agent, chatgpt, codex, computer-use, computer-use-agent, deepseek | Apache-2.0 | 2026-12-16 | ai-agent, chatgpt, codex｜Open-source, cross-platform alternative to OpenAI Skydive fo |
-| 10 | [UnternAI/ZAIC2026-LifeMate](https://github.com/UnternAI/ZAIC2026-LifeMate) | 94 | Python | lifemate, speech-recognition, zaic |  | 2026-12-15 | lifemate, speech-recognition, zaic｜Zalo AI Challenge 2026 · LifeMate \| Fusion-in-Thought by Tea |
+| 1 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | 540 | JavaScript |  | MIT | 2026-12-16 | Open-source 3D character editor for body and face sculpting, strand-based hair g |
+| 2 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | 237 | Python | 3d-reconstruction, agent-skills, blender, camera-tracking, claude-code, python | MIT | 2026-12-16 | 3d-reconstruction, agent-skills, blender｜Film a place on your phone, get it back in Blender at real s |
+| 3 | [OpenDCAI/Robodive](https://github.com/OpenDCAI/Robodive) | 131 | Python |  |  | 2026-12-16 |  |
+| 4 | [qiao/openpiano](https://github.com/qiao/openpiano) | 120 | TypeScript | mcp, midi, piano, threejs, typescript, web-audio | MIT | 2026-12-15 | mcp, midi, piano｜WebGL MIDI piano player with photorealistic render, automate |
+| 5 | [1314521gjy/engine-tuning-kit](https://github.com/1314521gjy/engine-tuning-kit) | 116 | Python |  |  | 2026-12-16 | ???? GPU ???????????:???????????4-bit KV ????????????????? |
+| 6 | [n4wmachine/creator-distill](https://github.com/n4wmachine/creator-distill) | 114 | Python |  | MIT | 2026-12-16 | Distill any practitioner YouTube channel into a reusable, updatable Creator Brai |
+| 7 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | 104 | JavaScript |  | MIT | 2026-12-16 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
+| 8 | [TeamBitChord/BitChord-PC](https://github.com/TeamBitChord/BitChord-PC) | 92 | TypeScript |  | GPL-3.0 | 2026-12-16 | BitChord for PC - A modern YouTube music client with clean aesthetics inspired f |
+| 9 | [AustinAWay/Darian-Voice](https://github.com/AustinAWay/Darian-Voice) | 92 | Python |  | MIT | 2026-12-15 | Darian is a family of ultra-lightweight, offline text-to-speech models built for |
+| 10 | [LambdaHumanoid/Awesome-skydive-robotics](https://github.com/LambdaHumanoid/Awesome-skydive-robotics) | 90 | Python |  | NOASSERTION | 2026-12-16 | 🪂 Can Skydive control robots? An open collection of experiments, demos, and benc |
 
 ## 备忘
 - ✅ 想回看的：把链接丢到 `review/queue.md`（你手动维护，最省心）
