@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "paipiange/uncensored-nsfw-ai-zh",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "SandBar-developer/VIctory-SandBar",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "BrakemanCutters10/OBS-Studio-Windows-Portable",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "theNetworkChuck/the-burrow",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "RyouDYFZ/RecognizeMe",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "paoloanzn/ane-native",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "mxhm11cr/WSM",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "aasejacobsen56168/papaya-nsfw-llm",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "tsssgoofy/lowtide-vi",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "rohamrajabzadeh/raspberry-vpn",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "anthropics/skills",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "microsoft/markitdown",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "ohmyzsh/ohmyzsh",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "Graphify-Labs/graphify",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "nilbuild/developer-roadmap",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "affaan-m/ECC",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "theNetworkChuck/the-burrow",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "rohamrajabzadeh/raspberry-vpn",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "niconielsen32/open-reality-view",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "Iturintel/qix",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "matheusmongarde/zapflow",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "zxfsadly/chinese-writing-skills",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "marselnenaj/tiny-voca-de",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "PramaLLC/BEN3",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "criptogus/juridico-open",
-      "date": "2026-12-01"
-    },
-    {
-      "name": "McFlurry76/gemini-on-duty",
-      "date": "2026-12-01"
-    },
-    {
       "name": "wrong-nebula/forma",
       "date": "2026-12-02"
     },
@@ -1559,6 +1439,126 @@
     {
       "name": "EschatiaLabs/localdive",
       "date": "2026-12-14"
+    },
+    {
+      "name": "icodehq/icode-dive",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "geohot0199/JEPA",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "CircleWarden/jenny-mod-redesigned",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "os6/nocamera",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-certifications",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Get455by/crypto-trading-bots",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "naklecha/caramel-2",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "CharlieDreemur/Anyone3D",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "0xSero/obliterate-model",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "excalidraw/excalidraw",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "shadcn-ui/ui",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "mattpocock/skills",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "icodehq/icode-dive",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "geohot0199/JEPA",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-certifications",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "naklecha/caramel-2",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "CharlieDreemur/Anyone3D",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "0xSero/obliterate-model",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "teee000/Roll-JEPA",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "TianyuCodings/NanoSkydive",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Valen-Team/open-skydive",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "UnternAI/ZAIC2026-LifeMate",
+      "date": "2026-12-15"
     }
   ]
 }
