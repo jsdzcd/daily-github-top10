@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "MiniMax-AI/MiniMax-M4",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "sarvarbekabdupattoyev/dictator-win",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "DimitriFourny/vibeOS",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "xikhar/pixelcore",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "okimesem1983/blender-ai-mcp-addon",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "rinbayconra1977/mit-institute-free-ai-api",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "NinjaStation/phonebox-pro",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "ForceCarpenterHearth/freellmapi-hub",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "Spymcconnector/hyperframes-studio-plus",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "AvalancheTurkey/Claude-BugHunter-Lite",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "tensorflow/tensorflow",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "Significant-Gravitas/AutoGPT",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "github/gitignore",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "clash-verge-rev/clash-verge-rev",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "stablyai/orca",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "github/spec-kit",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "EbookFoundation/free-programming-books",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "sarvarbekabdupattoyev/dictator-win",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "xikhar/pixelcore",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "okimesem1983/blender-ai-mcp-addon",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "rinbayconra1977/mit-institute-free-ai-api",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "ForceCarpenterHearth/freellmapi-hub",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "scarletdonorhovel/kiri-agent-extended",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "florianjsun/google-one-multiline",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "Axial-Compute/runout",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "RX-003/g1-multiline-research",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "qubitsolana/solanaqubit",
-      "date": "2026-12-03"
-    },
-    {
       "name": "gamingwithhomie/larp",
       "date": "2026-12-04"
     },
@@ -1679,6 +1559,126 @@
     {
       "name": "howtomakeaname/dsh-cua-turbo",
       "date": "2026-12-16"
+    },
+    {
+      "name": "anthropics/rattle",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "51bodila/101-percent-of-astra-6.3",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "jd-opensource/AnyDive",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "arkanapatrick/AI-Waifu-Generator",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "anbianpatrick/AI-Manga-Girl-Generator",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "pridesupplieradjust/Lossless-Scaling-2026",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "anthropics/skills",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "stablyai/orca",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "clash-verge-rev/clash-verge-rev",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "github/spec-kit",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "jd-opensource/AnyDive",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "arkanapatrick/AI-Waifu-Generator",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "anbianpatrick/AI-Manga-Girl-Generator",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "wy51ai/weduboard",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "AlibabaResearch/SparkDiffusion",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "ftooling/fcode",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "ndragun92/gamedev-craft",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "nanomena/miai-riichi-viewer",
+      "date": "2026-12-17"
     }
   ]
 }
