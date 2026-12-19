@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "gamingwithhomie/larp",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "GTA-Vl-Port-PC/.github",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "viante-ai/free-face-recognition",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "vercel-labs/tui",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "naziraseraezra/Gta6-port",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "avenoxai/hook-kutuphanesi",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "Tracktercharge/RustyFiles-X",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "brickpigeonport/LocalSend-Connect",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "CityChampionBoutique/orca-community",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "blizzardmitemode56/VIctory-Plus",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "n8n-io/n8n",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "microsoft/vscode",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "nilbuild/developer-roadmap",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "awesome-selfhosted/awesome-selfhosted",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "mattpocock/skills",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "viante-ai/free-face-recognition",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "vercel-labs/tui",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "nazribenla/jastxmarket",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "Oiltheexemplify/ai-crypto-signals",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "Onyxoacolander/ai-image-upscaler",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "BilibiliSponsorBlock/plugin",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "shadcn/laravel-starter-kits",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "alchaincyf/huashu-douyin-kit",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "hillevijacobijackel77/Seed-Generator",
-      "date": "2026-12-04"
-    },
-    {
-      "name": "rinbayconra1977/mit-institute-free-ai-api",
-      "date": "2026-12-04"
-    },
-    {
       "name": "HKUDS/Game-Anything",
       "date": "2026-12-05"
     },
@@ -1679,6 +1559,114 @@
     {
       "name": "nanomena/miai-riichi-viewer",
       "date": "2026-12-17"
+    },
+    {
+      "name": "heartchameleonneedle/Lossless-Scaling-2026",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "andrianapoplavskaya923-arch/ai-video-training",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "QazSmartVision-AI/ALPR-SDK-Android-iOS",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Minecraft-Jenny-Mods/.github",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "QazSmartVision-AI/FaceSDK-Windows-Linux",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "nekt0/free-trading-apis",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Free-Fire-Aimbot-Modmenu/.github",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "microsoft/vscode",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "mattpocock/skills",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "nekt0/free-trading-apis",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "V3sr/chonk.cpp",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "JoasASantos/artex-arsenal-kit",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "0xCodez/astra-3d-studio",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Zicore/swash",
+      "date": "2026-12-18"
     }
   ]
 }
