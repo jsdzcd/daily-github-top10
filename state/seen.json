@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "HKUDS/Game-Anything",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "atomsprout/vphone-windows",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "coytx/gora",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "PIE-xu/WCDuoGlass",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "MiniMax-AI/MFlashKV",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "matheusmongarde/pulse",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "classinspectorseam/mt5-gold-scalper-ea",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "DiamondGrackle/crypto-arbitrage-scanner",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "Chromezushow/youtube-downloader",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "ObsidianPacker/crypto-grid-bot",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "deepseek-ai/deepseek-harness",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "VoltAgent/awesome-design-md",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "awesome-selfhosted/awesome-selfhosted",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "mattpocock/skills",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "vinta/awesome-python",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "HKUDS/Game-Anything",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "coytx/gora",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "matheusmongarde/pulse",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "agnogad/ohmyrust",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "suyash-singh101/fast-dpdfnet",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "DrCintas/quantum-safe",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "kuraneko1/gemini-desktop-commander-mcp",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "sakuraoxo-clio/weiyu-vibevideo-skills",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "antonarhipov/frex",
-      "date": "2026-12-05"
-    },
-    {
-      "name": "d3xvn/pawn",
-      "date": "2026-12-05"
-    },
-    {
       "name": "liebridunin1973/meshmuse",
       "date": "2026-12-07"
     },
@@ -1667,6 +1547,126 @@
     {
       "name": "Zicore/swash",
       "date": "2026-12-18"
+    },
+    {
+      "name": "RitOnchain/opentick",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "ChipBeeRegister/Lossless-Scaling-2026",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "soci-art/3uFPSync-iOS",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "LEXUGE/robotic",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "LossIess-Scaling-Download-Port/.github",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "GTA-VI-Port-DownIoad/.github",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "3merillon/mote",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "rafaelvieiradelima/poseidons-kiss",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "tt-a1i/html-canvas",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "msitarzewski/agency-agents",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "mattpocock/skills",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "3merillon/mote",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "rafaelvieiradelima/poseidons-kiss",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "tt-a1i/html-canvas",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "ShuaixinHuang/sculta-rattle",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "noclipepe/poseidons-kiss",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "MiaAI-Lab/omp-persistent-mode",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Bitcoin-Efficient/Paper-Wallet-Generator",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "vreauestimare/vreauestimare-mcp",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "KhairallahA/awesome-free-astra-6.3",
+      "date": "2026-12-19"
     }
   ]
 }
