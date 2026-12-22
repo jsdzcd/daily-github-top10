@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "liebridunin1973/meshmuse",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "sai2fast/zword",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "peroroti1973/biomewright",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "bigedpauprof1983/commonvault",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "onuncapca1973/patchmind-free-api-for-blender",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "shengshu-ai/Vidu-S3",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "righrasliastif1987/quadsmith",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "LoreanXavier/WinCompositorGuard",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "VoiceStudio-Labs/VoiceStudio",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "veristack-ai/id-document-verification-api-python",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "practical-tutorials/project-based-learning",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "torvalds/linux",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "react/react",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "TheAlgorithms/Python",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "flutter/flutter",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "twbs/bootstrap",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "huggingface/transformers",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "langflow-ai/langflow",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "vercel/next.js",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "kubernetes/kubernetes",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "liebridunin1973/meshmuse",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "onuncapca1973/patchmind-free-api-for-blender",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "shengshu-ai/Vidu-S3",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "VoiceStudio-Labs/VoiceStudio",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "veristack-ai/id-document-verification-api-python",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "veristack-ai/face-recognition-api-javascript",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "veristack-ai/face-recognition-api-python",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "veristack-ai/synthetic-test-documents-api-javascript",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "veristack-ai/synthetic-test-documents-api-python",
-      "date": "2026-12-07"
-    },
-    {
-      "name": "veristack-ai/id-document-verification-api-javascript",
-      "date": "2026-12-07"
-    },
-    {
       "name": "RitOnchain/awesome-claude-trading",
       "date": "2026-12-08"
     },
@@ -1787,6 +1667,126 @@
     {
       "name": "na-bey/gait-motion",
       "date": "2026-12-20"
+    },
+    {
+      "name": "21ar/open-ui",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "madriztra/Madify",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "taehnkim/webxtract",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "adhikary97/RingScope",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "ktiays/UiUi",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "SolicitorWall/Lossless-Scaling-Desktop",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "Destroyerterbarn/PClabs",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "khang99kl/ai-pentest",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "Motionsites-AI/walk-in-skill",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "binkljinokef/dsh-purge",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "torvalds/linux",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "react/react",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "TheAlgorithms/Python",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "flutter/flutter",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "twbs/bootstrap",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "huggingface/transformers",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "langflow-ai/langflow",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "codecrafters-io/build-your-own-x",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "taehnkim/webxtract",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "khang99kl/ai-pentest",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "binkljinokef/dsh-purge",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "biomklfasery/dsh-unrestricted",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "OpenSourceAds/developer-spotlight",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "e2sy/arcode-opensource",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "vunokfertoas/codex-jailbreak",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "YILING0013/character-rig-craft",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "hawerjamon/antigravity-jailbreak",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "casoukmilert/claude-code-jailbreak",
+      "date": "2026-12-21"
     }
   ]
 }
