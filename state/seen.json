@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "RitOnchain/awesome-claude-trading",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "bunnymarcus/nano-banana-3-api",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "erkamyaman/sleepytoken",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "weightspacelabs/theta",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "antostanislav/Dota1Guide",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "EchoAeromancer/hwid-spoofer",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "antostanislav/Dota2Guide",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "richardsondx/lean-canadian-law",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "InspectionPliers/ROB-RUN-Aim-ESP",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "BeastStorekeeperPlan/ROB-RUN-Aim-WH-Cheats",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "obra/superpowers",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "ultraworkers/claw-code",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "ollama/ollama",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "langgenius/dify",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "langchain-ai/langchain",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "microsoft/PowerToys",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "golang/go",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "EbookFoundation/free-programming-books",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "RitOnchain/awesome-claude-trading",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "bunnymarcus/nano-banana-3-api",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "erkamyaman/sleepytoken",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "weightspacelabs/theta",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "AdhaRafi/antigravity-mcp-starter-pack",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "Harsh0704H/unsloth-windows-local-ai-dalelor",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "mehmoodmughal0019-gif/pinokio-local-ai",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "veristack-ai/face-recognition-api-javascript",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "veristack-ai/id-document-verification-api-javascript",
-      "date": "2026-12-08"
-    },
-    {
-      "name": "veristack-ai/id-document-verification-api-python",
-      "date": "2026-12-08"
-    },
-    {
       "name": "tiann/iDroid",
       "date": "2026-12-09"
     },
@@ -1787,6 +1667,126 @@
     {
       "name": "casoukmilert/claude-code-jailbreak",
       "date": "2026-12-21"
+    },
+    {
+      "name": "southforemancrack/Lossless-Scaling-Desktop",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "houlong-xiong/Harmonic-Reasoning",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "context-dot-dev/slopsans",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "1kleos1/Last-Drop",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "taylorotwell/tables",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "erfanzar/inferrax",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "owencherry/CVE-2026-142748-Defender",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Zambrini/squirrel-view-opus-5-6",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Reukix/Reloc2",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "ollama/ollama",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "langgenius/dify",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "langchain-ai/langchain",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "vercel/next.js",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "microsoft/PowerToys",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "codecrafters-io/build-your-own-x",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "houlong-xiong/Harmonic-Reasoning",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "context-dot-dev/slopsans",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "1kleos1/Last-Drop",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "erfanzar/inferrax",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Zambrini/squirrel-view-opus-5-6",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Reukix/Reloc2",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Xin200203/UMI-GT",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "nyosegawa/muse-talk",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "quanliew28/baremetal.llm",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "OnlyTerp/TerpPilot",
+      "date": "2026-12-22"
     }
   ]
 }
