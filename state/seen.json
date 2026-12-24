@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "tiann/iDroid",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "51bodila/quant-trading-math",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "Misakago/langcore-live2d-studio",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "facebookresearch/universal-brain",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "BladesmithNote/DolphinPro",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "fiendpelicanmarch/OllamaDesktop",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "RapidMartinRenew/XMRigEnhanced",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "RollerWarehouse/YuzuEnhanced",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "swarmbaserecord93/FreqtradeEnhanced",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "marselnenaj/tachyon",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "ossu/computer-science",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "DietrichGebert/ponytail",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "f/prompts.chat",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "rustdesk/rustdesk",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "EbookFoundation/free-programming-books",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "nilbuild/developer-roadmap",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "mattpocock/skills",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "51bodila/quant-trading-math",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "Misakago/langcore-live2d-studio",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "fiendpelicanmarch/OllamaDesktop",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "haskaomni/koma-rig",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "FaceOnLive/Face-Liveness-Detection-SDK-Windows",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "AabyssZG/NemesIIS-CVE-2026-142748",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "shegongkuAPI/sgk-api-docs",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "egoist/motionscript",
-      "date": "2026-12-09"
-    },
-    {
-      "name": "DeepNeuron/open-recursion",
-      "date": "2026-12-09"
-    },
-    {
       "name": "51bodila/all-uncensored-ai",
       "date": "2026-12-10"
     },
@@ -1787,6 +1667,126 @@
     {
       "name": "OnlyTerp/TerpPilot",
       "date": "2026-12-22"
+    },
+    {
+      "name": "cvhris144/uncensored-ai-photo-video-generators",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "adaptyteam/paywall-expert",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "yetone/alma",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "zeeekh35k/deepseek-pojia",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "graphviceroymodify/Lossless-Scaling-Desktop",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "imetn/homelab-os",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Networkraclippers/AI-Image-Video-Generator",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Roboparty/INTACT-Zero",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "zidhuship/silvex",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Meenic/firing-order",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "f/prompts.chat",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "golang/go",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "rustdesk/rustdesk",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "mattpocock/skills",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "obra/superpowers",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "adaptyteam/paywall-expert",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "yetone/alma",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "zeeekh35k/deepseek-pojia",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "imetn/homelab-os",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "taisuii/cve-2026-114015-capture",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "cihataykas/talktofit-3d-exercises",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "startvoyager/project-genesis",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "bharinosha/deepseek-harness-pojia",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "CheshireMew/character-3d",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "hawerjamon/gpt-pojia",
+      "date": "2026-12-23"
     }
   ]
 }
