@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "ACE-Music/ACE-Music-V1-Flash",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "CustodianSpire/Lossless-Scaling-2026",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "51bodila/awesome-chatgpt-trading",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "matedor159/almacen-mvp",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "petergpt/cpp-3d-styles",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "lmdk321321/AI-API-Gateway-Rankings",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "MANMAY01-bug/local-llm-chat-ui",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "Villageuepincers/GTA6-Vice-City-Port-Research",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "UniteArrowChaos/GTA6-Vice-City-PC-Research",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "anomalyco/opencode",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "firecrawl/firecrawl",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "Snailclimb/JavaGuide",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "Comfy-Org/ComfyUI",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "Shubhamsaboo/awesome-llm-apps",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "garrytan/gstack",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "ACE-Music/ACE-Music-V1-Flash",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "51bodila/awesome-chatgpt-trading",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "MANMAY01-bug/local-llm-chat-ui",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "maobao-ai/banana3-3d-poster",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "GuofuFeng/excel-data-cleaner",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "SamG-Coder/ProcThreeTree",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "Nbill27/Stikman-3D",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "antirez/macchinazero",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "Falknat/VoxAuth",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "csuyincs-creator/dawnui",
-      "date": "2026-12-11"
-    },
-    {
       "name": "MeshInfiltratorGuide/Lossless-Scaling-2026",
       "date": "2026-12-12"
     },
@@ -1787,6 +1667,126 @@
     {
       "name": "adaptyteam/paywall-expert",
       "date": "2026-12-24"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Revealer-team/Terminus",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "RysanaOS/FTLC",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "ashhart/HKV",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Motionsites-AI/cinematic-scroll",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "madewithcue/cuedesign",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Snailclimb/JavaGuide",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Comfy-Org/ComfyUI",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "garrytan/gstack",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "krahets/hello-algo",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "RysanaOS/FTLC",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "ashhart/HKV",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Motionsites-AI/cinematic-scroll",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "madewithcue/cuedesign",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "andrewtdiz/anime-pilot",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "davynaut/mcp-compat",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "gokayfem/conceptual-smooth-rigging",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "wellmade-play/deepseek-jailbreak-proxy",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "davidfowl/wirelab",
+      "date": "2026-12-25"
     }
   ]
 }
