@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "MeshInfiltratorGuide/Lossless-Scaling-2026",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "anomalyco/blood",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "hejingzhouai/geminidock",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "huami1314/Facet",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "lovisdotio/cloud-lab",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "Dgkncn/antigravity-breakarmor",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "WraithRegentBeam/GTA6-Vice-City-Windows-Research",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "YottaFlamingo/GTA6-Vice-City-Desktop-Research",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "zhenbai123/GPT-code-video-skills",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "xsser/agx",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "ggml-org/llama.cpp",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "openai/codex",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "Leonxlnx/taste-skill",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "react/react-native",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "earendil-works/pi",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "debpalash/VoiceStudio",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "mattpocock/skills",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "hejingzhouai/geminidock",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "lovisdotio/cloud-lab",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "Dgkncn/antigravity-breakarmor",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "zhenbai123/GPT-code-video-skills",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "xsser/agx",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "KrakenMonitor/Ai-illustrator-2026",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "w1379/Edinburgh-Through-the-Lens",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "Exploit-Garbage/Plumb",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "proofofian/spendgate",
-      "date": "2026-12-12"
-    },
-    {
-      "name": "heldeneye/storm-passage",
-      "date": "2026-12-12"
-    },
-    {
       "name": "cayden970207/nb3-pixel-character-craft",
       "date": "2026-12-13"
     },
@@ -1787,6 +1667,126 @@
     {
       "name": "davidfowl/wirelab",
       "date": "2026-12-25"
+    },
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Ping-2o/lara-f2",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "saieno/FF6-HD2D",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "meliatikah9/puubg",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "traefik49/rustcht",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "bazelairflow/marvelrivalscheat",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "SSS-Sunshine/QwenDive",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "DoneitP1/DepBisect",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "deepopen-com/daacoo",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "lishanglong90/koubou-video-edit",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "openai/codex",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Leonxlnx/taste-skill",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "morluto/rea",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "mattpocock/skills",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "SSS-Sunshine/QwenDive",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "DoneitP1/DepBisect",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "deepopen-com/daacoo",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "lishanglong90/koubou-video-edit",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "SiddDevZ/launch-video-skill",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "danielwh2/improve",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "paipiange2/ai-minigame-publisher",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "resarytrew/bookworm",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "jotage0410/genealogia-brasil",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "skydivelight/SkydiveLight",
+      "date": "2026-12-26"
     }
   ]
 }
