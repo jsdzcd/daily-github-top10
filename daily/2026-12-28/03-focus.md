@@ -1,27 +1,27 @@
 # 限定领域 Top10 — 2026-12-28
 
 ## 速览（30 秒）
-- Top10 合计 Stars：1548
-- 语言分布：Python 4 / JavaScript 3 / TypeScript 3
-- 热门主题：agent-skills, ai-writing, analytics, anthropic, anthropic-claude, anti-slop, blood, blood-lang
+- Top10 合计 Stars：3686
+- 语言分布：Python 4 / TypeScript 3 / JavaScript 2 / Unknown 1
+- 热门主题：ai-agents, claude, ai-coding, anthropic, chatgpt, claude-code, claude-code-gui, cli
 - 最热 3 个：
-  1) farrashaykar/not-just-x — ⭐ 634 — agent-skills, ai-writing, anti-slop｜Anti-slop and 
-  2) SandAI-org/MAGI-2 — ⭐ 196 — Inference code for MAGI-2, an open-weight audio-vi
-  3) every-app/openhawk — ⭐ 187 — analytics, cloudflare-workers, error-tracking｜The 
+  1) andrew-babo/gflow4ai — ⭐ 2062 — ai-agents, chatgpt, claude｜GFlow for AI Agents — a
+  2) HHAKOBIAN/claudus — ⭐ 309 — ai-agents, ai-coding, anthropic｜A free, open-sourc
+  3) rileycx/better-microcopy — ⭐ 236 — A skill for coding agents to write clearer button 
 
 ## Top10
 | # | Repo | Stars | Lang | Topics | License | Updated | Why |
 |---:|------|------:|------|--------|---------|---------|-----|
-| 1 | [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | 634 | JavaScript | agent-skills, ai-writing, anti-slop, chinese, claude-code-plugin, claude-skills | MIT | 2026-12-29 | agent-skills, ai-writing, anti-slop｜Anti-slop and humanizer skill for every medium, in English, |
-| 2 | [SandAI-org/MAGI-2](https://github.com/SandAI-org/MAGI-2) | 196 | Python |  | NOASSERTION | 2026-12-28 | Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V |
-| 3 | [every-app/openhawk](https://github.com/every-app/openhawk) | 187 | TypeScript | analytics, cloudflare-workers, error-tracking, mcp, posthog-alternative, product-analytics | MIT | 2026-12-28 | analytics, cloudflare-workers, error-tracking｜The PostHog alternative that's 10x cheaper, 10x easier to se |
-| 4 | [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) | 104 | Python | anthropic, anthropic-claude, check, claude, finch, privacy |  | 2026-12-28 | anthropic, anthropic-claude, check｜Check whether Claude Desktop's hidden device check ran on yo |
-| 5 | [Deepsleep114/prism-glow](https://github.com/Deepsleep114/prism-glow) | 102 | JavaScript |  | GPL-3.0 | 2026-12-28 | 专为 Wallpaper Engine 联动优化的 Windows 版 Codex 美化插件。支持创意工坊原生场景、视频原片直放和省电循环。场景最高可选 4K， |
-| 6 | [ilyasakin/bloodpdf](https://github.com/ilyasakin/bloodpdf) | 94 | JavaScript | blood, blood-lang, css-paged-media, html-to-pdf, pdf, ssrf-safe | MIT | 2026-12-28 | blood, blood-lang, css-paged-media｜Pure-Blood (caps: [], 0 unsafe, 0 Wasm host imports) HTML5+C |
-| 7 | [ant-research/DT-OCR](https://github.com/ant-research/DT-OCR) | 63 | Python |  | Apache-2.0 | 2026-12-28 |  |
-| 8 | [kromminga15-prog/Claude-Live-Status](https://github.com/kromminga15-prog/Claude-Live-Status) | 59 | TypeScript |  | MIT | 2026-12-28 | A live side panel for Claude Code: usage limits, agents at work, steps, project |
-| 9 | [benvinegar/pi-roam-projects](https://github.com/benvinegar/pi-roam-projects) | 56 | TypeScript |  | MIT | 2026-12-28 | Pi Roam plugin: projects with an orchestrator that splits work into threads |
-| 10 | [cnberg/pad5mac](https://github.com/cnberg/pad5mac) | 53 | Python |  | BSD-2-Clause-Patent | 2026-12-28 | OPPO Pad 5 Pro (OPD2511 / SM8850P) native macOS pure-RAM hardware bring-up patch |
+| 1 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | 2062 | TypeScript | ai-agents, chatgpt, claude, cursor, desktop-app, electron | MIT | 2026-12-29 | ai-agents, chatgpt, claude｜GFlow for AI Agents — a free, open-source Windows studio tha |
+| 2 | [HHAKOBIAN/claudus](https://github.com/HHAKOBIAN/claudus) | 309 | TypeScript | ai-agents, ai-coding, anthropic, claude, claude-code, claude-code-gui | MIT | 2026-12-29 | ai-agents, ai-coding, anthropic｜A free, open-source code editor and GUI for Claude Code on M |
+| 3 | [rileycx/better-microcopy](https://github.com/rileycx/better-microcopy) | 236 | Python |  | 0BSD | 2026-12-29 | A skill for coding agents to write clearer button labels, dialogs, and error mes |
+| 4 | [kevinzhow/mili-tts](https://github.com/kevinzhow/mili-tts) | 211 | Python |  | Apache-2.0 | 2026-12-29 | A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GG |
+| 5 | [nocmtriosmith-h1/hoat-hinh-2.5d-blender](https://github.com/nocmtriosmith-h1/hoat-hinh-2.5d-blender) | 206 | Python |  |  | 2026-12-29 | Khung làm phim hoạt hình 2.5D: nhân vật phẳng trong bối cảnh 3D, dựng bằng Blend |
+| 6 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | 171 | Python |  | MIT | 2026-12-29 | 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python |
+| 7 | [andrewtdiz/anime-meadow](https://github.com/andrewtdiz/anime-meadow) | 132 | TypeScript |  | MIT | 2026-12-28 | An anime-style landscape built entirely from code in Clay Engine: grass, trees, |
+| 8 | [omaribrahim6/agent-comms](https://github.com/omaribrahim6/agent-comms) | 125 | JavaScript |  | MIT | 2026-12-28 | Coordinate many AI agents and people through one GitHub issue |
+| 9 | [xikhar/shadeland](https://github.com/xikhar/shadeland) | 122 | JavaScript |  | MIT | 2026-12-29 | A hand-painted tropical island you can reshape in the browser. Plain WebGL 2, no |
+| 10 | [elsyegvirre/claw-shield](https://github.com/elsyegvirre/claw-shield) | 112 |  | ai-agents, cli, developer-tools, llm, sandbox | MIT | 2026-12-29 | ai-agents, cli, developer-tools｜Zero-trust firewall & sandbox for local AI agents. Stop your |
 
 ## 备忘
 - ✅ 想回看的：把链接丢到 `review/queue.md`（你手动维护，最省心）
