@@ -1,27 +1,27 @@
 # 活跃/被关注 Top10（过去24h） — 2026-12-30
 
 ## 速览（30 秒）
-- Top10 合计 Stars：1378896
-- 语言分布：TypeScript 4 / C++ 1 / Go 1 / JavaScript 1 / Jupyter Notebook 1 / Python 1
-- 热门主题：agent-skills, ai-agents, antigravity, claude-code, acpx, agent-orchestration, agentic-ai, ai
+- Top10 合计 Stars：3290402
+- 语言分布：TypeScript 3 / Python 2 / Shell 2 / C 1 / JavaScript 1 / Rust 1
+- 热门主题：ai, agent-skills, android, claude-code, cli, education, ai-agents, anthropic
 - 最热 3 个：
-  1) github/gitignore — ⭐ 176950 — git, gitignore｜A collection of useful .gitignore t
-  2) Graphify-Labs/graphify — ⭐ 167171 — ai-agents, antigravity, ast｜Turn any codebase, wit
-  3) yangshun/tech-interview-handbook — ⭐ 144251 — algorithm, algorithm-interview, algorithm-intervie
+  1) ohmyzsh/ohmyzsh — ⭐ 191875 — cli, cli-app, oh-my-zsh｜🙃 A delightful, community-
+  2) Genymobile/scrcpy — ⭐ 159826 — android, c, camera｜Display and control your Androi
+  3) pbakaus/impeccable — ⭐ 134652 — agent-skills, ai, anti-slop｜The design vocabulary 
 
 ## Top10
 | # | Repo | Stars | Lang | Topics | License | Updated | Why |
 |---:|------|------:|------|--------|---------|---------|-----|
-| 1 | [github/gitignore](https://github.com/github/gitignore) | 176950 |  | git, gitignore | CC0-1.0 | 2026-12-31 | git, gitignore｜A collection of useful .gitignore templates |
-| 2 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 167171 | Python | ai-agents, antigravity, ast, claude-code, code-analysis, code-search | Apache-2.0 | 2026-12-30 | ai-agents, antigravity, ast｜Turn any codebase, with its docs, SQL schemas, configs, and |
-| 3 | [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | 144251 | TypeScript | algorithm, algorithm-interview, algorithm-interview-questions, algorithms, behavioral-interviews, coding-interviews | MIT | 2026-12-30 | algorithm, algorithm-interview, algorithm-interview-questions｜Curated coding interview preparation materials for busy soft |
-| 4 | [earendil-works/pi](https://github.com/earendil-works/pi) | 130728 | TypeScript |  | MIT | 2026-12-30 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 5 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 128055 | Go | cncf, containers, go, kubernetes | Apache-2.0 | 2026-12-30 | cncf, containers, go｜Production-Grade Container Scheduling and Management |
-| 6 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 127589 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor, skills | MIT | 2026-12-30 | agent-skills, antigravity, claude-code｜Production-grade engineering skills for AI coding agents. |
-| 7 | [react/react-native](https://github.com/react/react-native) | 127261 | C++ | android, app-framework, cross-platform, ios, mobile, mobile-development | MIT | 2026-12-30 | android, app-framework, cross-platform｜A framework for building native applications using React |
-| 8 | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 126292 | Jupyter Notebook | ai, azure, chatgpt, dall-e, generative-ai, generativeai | MIT | 2026-12-30 | ai, azure, chatgpt｜21 Lessons, Get Started Building with Generative AI |
-| 9 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 125722 | TypeScript | acpx, agent-orchestration, agent-skills, agentic-ai, ai-agents, ai-engineering | MIT | 2026-12-31 | acpx, agent-orchestration, agent-skills｜The open-source app everyone uses to manage agents at work |
-| 10 | [immich-app/immich](https://github.com/immich-app/immich) | 124877 | TypeScript | backup-tool, flutter, google-photos, google-photos-alternative, javascript, mobile-app | AGPL-3.0 | 2026-12-30 | backup-tool, flutter, google-photos｜High performance self-hosted photo and video management solu |
+| 1 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191875 | Shell | cli, cli-app, oh-my-zsh, oh-my-zsh-plugin, oh-my-zsh-theme, ohmyzsh | MIT | 2026-12-31 | cli, cli-app, oh-my-zsh｜🙃 A delightful, community-driven framework for managing your |
+| 2 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 159826 | C | android, c, camera, ffmpeg, libav, mirroring | Apache-2.0 | 2026-12-31 | android, c, camera｜Display and control your Android device |
+| 3 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 134652 | Rust | agent-skills, ai, anti-slop, design, slop | Apache-2.0 | 2026-12-31 | agent-skills, ai, anti-slop｜The design vocabulary for your coding agent. Steer with poli |
+| 4 | [morluto/rea](https://github.com/morluto/rea) | 518312 | TypeScript | agent-skills, ai, android, blood, claude-code, cli | MIT | 2026-12-30 | agent-skills, ai, android｜Reverse engineer anything, Reimagine everything. RE anything |
+| 5 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460761 | TypeScript | careers, certification, community, curriculum, d3, education | BSD-3-Clause | 2026-12-30 | careers, certification, community｜freeCodeCamp.org's open-source codebase and curriculum. Lear |
+| 6 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404642 | Python | books, education, hacktoberfest, list, resource | CC-BY-4.0 | 2026-12-31 | books, education, hacktoberfest｜:books: Freely available programming books |
+| 7 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 397206 | TypeScript | ai, assistant, crustacean, molty, openclaw, own-your-data | MIT | 2026-12-31 | ai, assistant, crustacean｜The AI that really does things. Any OS. Any Platform. The lo |
+| 8 | [obra/superpowers](https://github.com/obra/superpowers) | 346559 | Shell | ai, brainstorming, coding, obra, sdlc, skills | MIT | 2026-12-31 | ai, brainstorming, coding｜An agentic skills framework & software development methodolo |
+| 9 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | 343882 | Python | awesome, awesome-list, python, python-frameworks, python-libraries, python-tools | NOASSERTION | 2026-12-31 | awesome, awesome-list, python｜The definitive list that answers "I want to do X in Python, |
+| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 332687 | JavaScript | ai-agents, anthropic, claude, claude-code, developer-tools, llm | MIT | 2026-12-31 | ai-agents, anthropic, claude｜The agent harness performance optimization system. Skills, i |
 
 ## 备忘
 - ✅ 想回看的：把链接丢到 `review/queue.md`（你手动维护，最省心）

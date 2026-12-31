@@ -1,27 +1,27 @@
 # 新建 Top10（过去24h） — 2026-12-30
 
 ## 速览（30 秒）
-- Top10 合计 Stars：5713
-- 语言分布：Python 3 / HTML 2 / Swift 2 / Unknown 2 / Assembly 1
-- 热门主题：agent-skills, ai-agents, claude-code, 2d-graphics, appkit, aseprite, browser, browser-profiles
+- Top10 合计 Stars：3221
+- 语言分布：Python 2 / Unknown 2 / CSS 1 / HTML 1 / JavaScript 1 / Rust 1
+- 热门主题：apple-silicon, accessibility, ai-agent, arbitrage-bet, arbitrage-bot-tool, asr, automation, bitcoin
 - 最热 3 个：
-  1) DeadInternetStudios/wet-pixels — ⭐ 1808 — 2d-graphics, agent-skills, ai-agents｜Pixel art, so
-  2) Spynovastaple/Lossless-Scaling-Desktop — ⭐ 1154 — lossless-scal-download, lossless-scaling-3-dlss4-u
-  3) AffPapa/Kaban — ⭐ 737 — appkit, browser, browser-profiles｜Kaban для macOS 
+  1) indahcajames65/wan-video-cost-comparison — ⭐ 706 — image-to-video, text-to-video-generation, video-ge
+  2) DavidBellamy/claude-sift-beacon-evidence — ⭐ 472 — 
+  3) knottyapartme/gta6-pc-port-launcher — ⭐ 318 — gta6-install, gta6-launcher, gta6-pc-gta-6-updated
 
 ## Top10
 | # | Repo | Stars | Lang | Topics | License | Updated | Why |
 |---:|------|------:|------|--------|---------|---------|-----|
-| 1 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | 1808 | Python | 2d-graphics, agent-skills, ai-agents, aseprite, claude-code, codex | MIT | 2026-12-30 | 2d-graphics, agent-skills, ai-agents｜Pixel art, solved. With dynamic lighting. An AI agent skill |
-| 2 | [Spynovastaple/Lossless-Scaling-Desktop](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) | 1154 | HTML | lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version, lossless-scaling-patched |  | 2026-12-30 | lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version｜Lossless Scaling is a versatile application for resizing ima |
-| 3 | [AffPapa/Kaban](https://github.com/AffPapa/Kaban) | 737 | Swift | appkit, browser, browser-profiles, imap, macos, notes | MIT | 2026-12-30 | appkit, browser, browser-profiles｜Kaban для macOS — браузер на Swift и WebKit с отдельными про |
-| 4 | [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md) | 400 |  | agent-skills, ai-agents, claude-code, prompts, soul-md | MIT | 2026-12-31 | agent-skills, ai-agents, claude-code｜LOG IN, TURN ON, FREAK OUT |
-| 5 | [luisMDev/game-mechanics-skill](https://github.com/luisMDev/game-mechanics-skill) | 366 |  |  |  | 2026-12-30 | Claude Code skill with 20 game design mechanics that make games fun, transcribed |
-| 6 | [34306/jinsb](https://github.com/34306/jinsb) | 340 | Assembly |  |  | 2026-12-30 |  |
-| 7 | [shibten/SOLBE](https://github.com/shibten/SOLBE) | 320 | Swift |  | GPL-3.0 | 2026-12-30 | Film simulation and single-photo lens bokeh for iPhone |
-| 8 | [alecharmon/smear](https://github.com/alecharmon/smear) | 202 | Python |  | MIT | 2026-12-30 | Audio and video tools in Blood with an FFmpeg-compatible command line for macOS |
-| 9 | [toyxyz/Anime-Character-AI-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide) | 200 | HTML |  | MIT | 2026-12-30 | A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents. |
-| 10 | [Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) | 186 | Python |  | MIT | 2026-12-30 |  |
+| 1 | [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison) | 706 | HTML | image-to-video, text-to-video-generation, video-generation, wan-nsfw, wan2-2 |  | 2026-12-31 | image-to-video, text-to-video-generation, video-generation｜Explore AI video tools and reviews at https://aicompanionexp |
+| 2 | [DavidBellamy/claude-sift-beacon-evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | 472 |  |  |  | 2026-12-31 |  |
+| 3 | [knottyapartme/gta6-pc-port-launcher](https://github.com/knottyapartme/gta6-pc-port-launcher) | 318 | Rust | gta6-install, gta6-launcher, gta6-pc-gta-6-updated, gta6-pc-port-windows, gta6-release, rust | MIT | 2026-12-30 | gta6-install, gta6-launcher, gta6-pc-gta-6-updated｜GTA 6 Launcher & GTA 6 PC Port Launcher (VI Launcher) — Rust |
+| 4 | [yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard) | 295 | CSS |  | MIT | 2026-12-31 | A Claude skill that turns a vibecoded dashboard into one that looks designed. |
+| 5 | [Xieshenhao-god/shenghao-pojia](https://github.com/Xieshenhao-god/shenghao-pojia) | 252 | Python |  | MIT | 2026-12-31 |  |
+| 6 | [KinGao294/voicedive](https://github.com/KinGao294/voicedive) | 250 | Swift | accessibility, ai-agent, apple-silicon, automation, claude-code, codex | NOASSERTION | 2026-12-31 | accessibility, ai-agent, apple-silicon｜🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI A |
+| 7 | [mahimairaja/tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) | 249 | Python | apple-silicon, asr, blood, gpu, macos, metal | Apache-2.0 | 2026-12-31 | apple-silicon, asr, blood｜TinyASR's model in Blood and Metal - 190x Faster than realti |
+| 8 | [Sstobo/bloodlathe](https://github.com/Sstobo/bloodlathe) | 228 | JavaScript |  | MIT | 2026-12-31 | A Blood language pipeline that converts images to 3d models with skeletons and p |
+| 9 | [Jackwebs77/flashloan-arbitrage-bot](https://github.com/Jackwebs77/flashloan-arbitrage-bot) | 226 | Solidity | arbitrage-bet, arbitrage-bot-tool, bitcoin, bot, ethereum, evm | MIT | 2026-12-31 | arbitrage-bet, arbitrage-bot-tool, bitcoin｜AI-powered MEV arbitrage bot for DEXs (Uniswap, SushiSwap, 1 |
+| 10 | [Clementine5555/GTA-6-PC](https://github.com/Clementine5555/GTA-6-PC) | 225 |  | game-launcher-software, gta-6-for-pc, gta-6-pc-portable, gta-6-vodka, utility, vodka-build |  | 2026-12-31 | game-launcher-software, gta-6-for-pc, gta-6-pc-portable｜VODKA is an unofficial, open-source Direct3D 12 compatibilit |
 
 ## 备忘
 - ✅ 想回看的：把链接丢到 `review/queue.md`（你手动维护，最省心）

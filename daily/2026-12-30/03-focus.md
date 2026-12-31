@@ -1,27 +1,27 @@
 # 限定领域 Top10 — 2026-12-30
 
 ## 速览（30 秒）
-- Top10 合计 Stars：3082
-- 语言分布：Python 8 / JavaScript 1 / TypeScript 1
-- 热门主题：cyberpunk, devops, devops-tools, 2d-graphics, agent-skills, ai-agents, aseprite, automation
+- Top10 合计 Stars：1694
+- 语言分布：Python 5 / JavaScript 3 / Go 1 / TypeScript 1
+- 热门主题：product-analytics, analytics, android-reverse-engineering, apple-silicon, asr, blood, blood-lang, clickhouse
 - 最热 3 个：
-  1) DeadInternetStudios/wet-pixels — ⭐ 1808 — 2d-graphics, agent-skills, ai-agents｜Pixel art, so
-  2) alecharmon/smear — ⭐ 202 — Audio and video tools in Blood with an FFmpeg-comp
-  3) Zefan-Cai/LastKV — ⭐ 186 — 
+  1) Xieshenhao-god/shenghao-pojia — ⭐ 252 — 
+  2) mahimairaja/tinyasr.blood — ⭐ 249 — apple-silicon, asr, blood｜TinyASR's model in Blood
+  3) Sstobo/bloodlathe — ⭐ 228 — A Blood language pipeline that converts images to 
 
 ## Top10
 | # | Repo | Stars | Lang | Topics | License | Updated | Why |
 |---:|------|------:|------|--------|---------|---------|-----|
-| 1 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | 1808 | Python | 2d-graphics, agent-skills, ai-agents, aseprite, claude-code, codex | MIT | 2026-12-30 | 2d-graphics, agent-skills, ai-agents｜Pixel art, solved. With dynamic lighting. An AI agent skill |
-| 2 | [alecharmon/smear](https://github.com/alecharmon/smear) | 202 | Python |  | MIT | 2026-12-30 | Audio and video tools in Blood with an FFmpeg-compatible command line for macOS |
-| 3 | [Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) | 186 | Python |  | MIT | 2026-12-30 |  |
-| 4 | [gabrielbuzziv/social-farm](https://github.com/gabrielbuzziv/social-farm) | 159 | TypeScript |  | MIT | 2026-12-30 | Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Ins |
-| 5 | [garden-36/cyberpulse-cli](https://github.com/garden-36/cyberpulse-cli) | 149 | Python | automation, cyberpunk, terminal-tool, terminal-tooling, terminal-toolkit, terminal-tools | MIT | 2026-12-30 | automation, cyberpunk, terminal-tool｜⚡ Cyberpunk-styled AI & system automation CLI tool for devel |
-| 6 | [garden-36/cybervault-cli](https://github.com/garden-36/cybervault-cli) | 145 | Python | cyberpunk, password-generator, password-generator-javascript, password-generator-py, password-generator-python, password-generator-web | MIT | 2026-12-30 | cyberpunk, password-generator, password-generator-javascript｜🔐 Zero-knowledge cyberpunk CLI password generator & encrypte |
-| 7 | [BillMcneil7/PulseCheck-CLI](https://github.com/BillMcneil7/PulseCheck-CLI) | 117 | Python | devops, devops-tools, healthcheck, monitoring, open-source, ssl-checker | MIT | 2026-12-30 | devops, devops-tools, healthcheck｜Fast CLI tool to monitor website uptime, response latency, a |
-| 8 | [BillMcneil7/CryoSnap](https://github.com/BillMcneil7/CryoSnap) | 109 | Python |  | MIT | 2026-12-30 |  |
-| 9 | [BillMcneil7/PortSentry](https://github.com/BillMcneil7/PortSentry) | 109 | Python | devops, devops-automation, devops-platform, devops-team, devops-tools, networking | MIT | 2026-12-30 | devops, devops-automation, devops-platform｜Fast local port scanner and process inspector. Identify who |
-| 10 | [xtdw/chess-tempo](https://github.com/xtdw/chess-tempo) | 98 | JavaScript |  |  | 2026-12-30 | Tempo: a Chromium extension that overlays local Stockfish analysis on Chess.com |
+| 1 | [Xieshenhao-god/shenghao-pojia](https://github.com/Xieshenhao-god/shenghao-pojia) | 252 | Python |  | MIT | 2026-12-31 |  |
+| 2 | [mahimairaja/tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) | 249 | Python | apple-silicon, asr, blood, gpu, macos, metal | Apache-2.0 | 2026-12-31 | apple-silicon, asr, blood｜TinyASR's model in Blood and Metal - 190x Faster than realti |
+| 3 | [Sstobo/bloodlathe](https://github.com/Sstobo/bloodlathe) | 228 | JavaScript |  | MIT | 2026-12-31 | A Blood language pipeline that converts images to 3d models with skeletons and p |
+| 4 | [hitrich/prodspan](https://github.com/hitrich/prodspan) | 174 | TypeScript | clickhouse, customer-feedback, postgresql, product-analytics, product-management, self-hosted | Apache-2.0 | 2026-12-31 | clickhouse, customer-feedback, postgresql｜Self-hosted product analytics for tracing customer feedback, |
+| 5 | [52Lxcloud/luci-theme-lxinwrt](https://github.com/52Lxcloud/luci-theme-lxinwrt) | 149 | JavaScript |  | Apache-2.0 | 2026-12-31 | 极简轻量的 OpenWrt / ImmortalWrt LuCI 主题 |
+| 6 | [ogentoai/bloodstat](https://github.com/ogentoai/bloodstat) | 148 | JavaScript | analytics, blood-lang, error-tracking, feature-flags, posthog, product-analytics | MIT | 2026-12-31 | analytics, blood-lang, error-tracking｜The PostHog alternative that is one program and a 2 MB downl |
+| 7 | [martinezehw992/kping](https://github.com/martinezehw992/kping) | 139 | Go |  | MIT | 2026-12-31 | Fast, concurrent HTTP/HTTPS endpoint health & latency CLI monitor written in pur |
+| 8 | [Accio-org/SkyCUA](https://github.com/Accio-org/SkyCUA) | 135 | Python |  | Apache-2.0 | 2026-12-31 | ⚡ SkyCUA \| Real-time computer use — act fast, think when needed. |
+| 9 | [3441293738/xhs-doc-V9.57.0](https://github.com/3441293738/xhs-doc-V9.57.0) | 111 | Python | android-reverse-engineering, cryptography, device-fingerprint, ecdh, flask, protobuf | MIT | 2026-12-30 | android-reverse-engineering, cryptography, device-fingerprint｜XHS Android 9.57.0 纯 Python 全栈协议算法实现、配套文档与可视化控制台 |
+| 10 | [KarimElHannouti/IZANAGI](https://github.com/KarimElHannouti/IZANAGI) | 109 | Python |  | NOASSERTION | 2026-12-30 | Turn a video of an animal or a person into a rigged, animated character in Maya. |
 
 ## 备忘
 - ✅ 想回看的：把链接丢到 `review/queue.md`（你手动维护，最省心）
