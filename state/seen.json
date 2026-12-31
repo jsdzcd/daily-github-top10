@@ -1,366 +1,6 @@
 {
   "items": [
     {
-      "name": "icodehq/icode-dive",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "geohot0199/JEPA",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "CircleWarden/jenny-mod-redesigned",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "os6/nocamera",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "RitOnchain/awesome-claude-certifications",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "Get455by/crypto-trading-bots",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "naklecha/caramel-2",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "lymvista/DeskDive",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "CharlieDreemur/Anyone3D",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "0xSero/obliterate-model",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "ohmyzsh/ohmyzsh",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "excalidraw/excalidraw",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "shadcn-ui/ui",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "EbookFoundation/free-programming-books",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "nilbuild/developer-roadmap",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "mattpocock/skills",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "awesome-selfhosted/awesome-selfhosted",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "icodehq/icode-dive",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "geohot0199/JEPA",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "RitOnchain/awesome-claude-certifications",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "naklecha/caramel-2",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "CharlieDreemur/Anyone3D",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "0xSero/obliterate-model",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "teee000/Roll-JEPA",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "TianyuCodings/NanoSkydive",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "Valen-Team/open-skydive",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "UnternAI/ZAIC2026-LifeMate",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "azakhary/humanoit",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "TiElixir/blender-anything",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "huizhi-ai/AI-IAM",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "xoreaxeaxeax/brainfuck-inside",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "Send-from-my-Claude/AI-book",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "skicarver522/VI-Emotes",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "rfgplk/fibmalloc",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "castor639/airglide",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "DeadInternetStudios/dead-internet-skills",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "zicojiao/opendive",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "Graphify-Labs/graphify",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "EbookFoundation/free-programming-books",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "nilbuild/developer-roadmap",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "mattpocock/skills",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "awesome-selfhosted/awesome-selfhosted",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "obra/superpowers",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "affaan-m/ECC",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "azakhary/humanoit",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "TiElixir/blender-anything",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "OpenDCAI/Robodive",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "qiao/openpiano",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "1314521gjy/engine-tuning-kit",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "n4wmachine/creator-distill",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "SirilLM/siri-llm",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "TeamBitChord/BitChord-PC",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "AustinAWay/Darian-Voice",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "LambdaHumanoid/Awesome-skydive-robotics",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "xzx34/PaperDraw",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "yushu-ing/MacOverseas",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "challmy/Sharkode",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "voyager-so/physika",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "wesbos/freshbos",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "DanielOu1208/stardive",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "Prithvi-Web/cinematic-city-blender",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "NightingaleCram/robrun-private-tool-mod",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "xuliang2024/lowb",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "witnesstodark/broken-sky",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "yangshun/tech-interview-handbook",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "EbookFoundation/free-programming-books",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "openclaw/openclaw",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "nilbuild/developer-roadmap",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "mattpocock/skills",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "awesome-selfhosted/awesome-selfhosted",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "obra/superpowers",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "xzx34/PaperDraw",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "challmy/Sharkode",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "voyager-so/physika",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "wesbos/freshbos",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "Prithvi-Web/cinematic-city-blender",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "xuliang2024/lowb",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "apekshik/anywater",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "web-casa/divemakeup",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "AgusNicco/DirtyWrap",
-      "date": "2026-12-16"
-    },
-    {
-      "name": "howtomakeaname/dsh-cua-turbo",
-      "date": "2026-12-16"
-    },
-    {
       "name": "anthropics/rattle",
       "date": "2026-12-17"
     },
@@ -1787,6 +1427,126 @@
     {
       "name": "elsyegvirre/claw-shield",
       "date": "2026-12-28"
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Spynovastaple/Lossless-Scaling-Desktop",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "AffPapa/Kaban",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "xraymemory/shrooms.md",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "luisMDev/game-mechanics-skill",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "34306/jinsb",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "shibten/SOLBE",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "alecharmon/smear",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "toyxyz/Anime-Character-AI-Guide",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Zefan-Cai/LastKV",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "github/gitignore",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Graphify-Labs/graphify",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "yangshun/tech-interview-handbook",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "earendil-works/pi",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "kubernetes/kubernetes",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "addyosmani/agent-skills",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "react/react-native",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "microsoft/generative-ai-for-beginners",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "paperclipai/paperclip",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "immich-app/immich",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "alecharmon/smear",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Zefan-Cai/LastKV",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "gabrielbuzziv/social-farm",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "garden-36/cyberpulse-cli",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "garden-36/cybervault-cli",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "BillMcneil7/PulseCheck-CLI",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "BillMcneil7/CryoSnap",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "BillMcneil7/PortSentry",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "xtdw/chess-tempo",
+      "date": "2026-12-30"
     }
   ]
 }
