@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "name": "anthropics/rattle",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "jonathanmuller/NoModem",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "51bodila/101-percent-of-astra-6.3",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "jd-opensource/AnyDive",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "arkanapatrick/AI-Waifu-Generator",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "anbianpatrick/AI-Manga-Girl-Generator",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "pridesupplieradjust/Lossless-Scaling-2026",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "anthropics/skills",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "tensorflow/tensorflow",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "stablyai/orca",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "Significant-Gravitas/AutoGPT",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "clash-verge-rev/clash-verge-rev",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "github/spec-kit",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "public-apis/public-apis",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "morluto/rea",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "EbookFoundation/free-programming-books",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "jd-opensource/AnyDive",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "arkanapatrick/AI-Waifu-Generator",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "anbianpatrick/AI-Manga-Girl-Generator",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "wy51ai/weduboard",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "AlibabaResearch/SparkDiffusion",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "ftooling/fcode",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "ndragun92/gamedev-craft",
-      "date": "2026-12-17"
-    },
-    {
-      "name": "nanomena/miai-riichi-viewer",
-      "date": "2026-12-17"
-    },
-    {
       "name": "heartchameleonneedle/Lossless-Scaling-2026",
       "date": "2026-12-18"
     },
@@ -1667,6 +1547,126 @@
     {
       "name": "KarimElHannouti/IZANAGI",
       "date": "2026-12-30"
+    },
+    {
+      "name": "destacalestari56/wan-motion-review",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "achimala/superdream",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "koalabrezo/ValEngine",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "di404/lvdou-tts",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "anton-shuravin/anticancer-molecules-72",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "pstpn/bloody",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "anomalyco/blood-sound",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "harshabuddala/bloodytube",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "kaoticon/qlens",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "stablyai/orca",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "clash-verge-rev/clash-verge-rev",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "obra/superpowers",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "di404/lvdou-tts",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "pstpn/bloody",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "981773252/tesla-usb-autoinstall",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "hyp3rclaw/crayon-humans",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "kelterkum/port-kestrel",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "kelterkum/env-kestrel",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Tumenets/SchemaTerapy-Education",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "poteto/grok-5-aaa-experiments",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "wenfengwang/paddock",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "donnascottp228/portpulse",
+      "date": "2026-12-31"
     }
   ]
 }
